@@ -30,7 +30,9 @@ Key activities:
 - Selected the AWS Region.
 - Reviewed bucket properties and configuration.
 
-Evidence: `screenshots/01-s3-bucket-created.webp.png`
+Evidence: `**Evidence: S3 Bucket Created**
+
+![S3 Bucket Created](screenshots/01-s3-bucket-created.webp.png)`
 
 ### Task 2 – Configure S3 Encryption
 
