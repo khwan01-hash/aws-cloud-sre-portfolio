@@ -42,7 +42,9 @@ Observed configuration:
 - Encryption type: SSE-S3 (Amazon S3 managed keys).
 - Server-side encryption is automatically applied to new objects.
 
-Evidence: `screenshots/02-s3-encryption-sse-s3.webp.png`
+Evidence: `**Evidence: S3 Bucket Created**
+
+![S3 Bucket Created](screenshots/02-s3-encryption-sse-s3.webp.png) `
 
 ### Task 3 – Create IAM Least-Privilege Policy
 
@@ -57,7 +59,7 @@ The policy included:
 
 The policy separated bucket-level and object-level permissions and restricted resources to the intended bucket.
 
-Evidence: `screenshots/03-iam-least-privilege-policy.webp.png`
+Evidence: ![S3 Bucket Created](screenshots/03-iam-least-privilege-policy.webp.png) `
 
 ### Task 4 – Upload S3 Objects
 
@@ -69,7 +71,7 @@ Verified:
 - Object properties.
 - S3 object details.
 
-Evidence: `screenshots/04-s3-object-upload.webp.png`
+Evidence:![S3 Bucket Created](screenshots/04-s3-object-upload.webp.png) `
 
 ### Task 5 – Enable S3 Bucket Versioning
 
@@ -83,7 +85,7 @@ Observed:
 
 This demonstrates how S3 Versioning helps preserve previous object versions and supports recovery.
 
-Evidence: `screenshots/05-s3-versioning-enabled.webp.png`
+Evidence: ![S3 Bucket Created](screenshots/05-s3-versioning-enabled.webp.png) `
 
 ### Task 6 – Verify Object Version History
 
@@ -91,7 +93,7 @@ Reviewed the object version history in the S3 console.
 
 Verified that multiple versions of the same object were retained after uploading an updated file.
 
-Evidence: `screenshots/06-s3-object-version-history.webp.png`
+Evidence: ![S3 Bucket Created](screenshots/06-s3-object-version-history.png) `
 
 ### Task 7 – Review Block Public Access
 
@@ -103,7 +105,7 @@ Observed:
 
 This configuration helps prevent unintended public access to the bucket and its objects.
 
-Evidence: `screenshots/07-s3-block-public-access.webp.png`
+Evidence: ![S3 Bucket Created](screenshots/07-s3-block-public-access.webp.png) `
 
 ## 4. IAM Permission Troubleshooting
 
